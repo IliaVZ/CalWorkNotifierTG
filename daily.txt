@@ -1,5 +1,4 @@
-📅 Nothing due tonight (Fri Nov 27) 🎉
-Next deadline: Sun Nov 29
+📅 Due tonight (Sun Nov 29)
 
 CS 61A
 • Homework 9 SQL
