@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "classes": {
     "CS 61A": [
       {
@@ -207,10 +207,10 @@
         "url": "https://cs61a.org/fa26/hw/hw09/"
       },
       {
-        "title": "Lab 11 Testing",
+        "title": "Lab 11 SQL Aggregation",
         "raw_due": "Wed 12/2",
         "due": "2026-12-02",
-        "url": null
+        "url": "https://cs61a.org/fa26/labs/lab11/"
       },
       {
         "title": "Homework 10 Finale",
