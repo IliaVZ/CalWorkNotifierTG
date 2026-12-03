@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-02",
   "classes": {
     "CS 61A": [
       {
@@ -374,13 +374,13 @@
         "title": "Homework 11 Classification",
         "raw_due": "12/6",
         "due": "2026-12-06",
-        "url": null
+        "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Fhw%2Fhw11%2Fhw11.ipynb"
       },
       {
         "title": "Lab 10",
         "raw_due": "12/4",
         "due": "2026-12-04",
-        "url": null
+        "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Flab%2Flab10%2Flab10.ipynb"
       },
       {
         "title": "Homework 12 Extra Credit",

@@ -1,5 +1,9 @@
-📅 Due tonight (Tue Dec 1)
+📅 Due tonight (Wed Dec 2)
 
-CS 47B
-• Project 5C: BYOW Interactivity
-  https://fa26.datastructur.es/proj5/proj5c
+CS 61A
+• Project 4 Animator
+  https://cs61a.org/fa26/projects/animator/
+• Project 4 Animator (TypeScript)
+  https://cs61a.org/fa26/projects/animator-ts/
+• Lab 11 SQL Aggregation
+  https://cs61a.org/fa26/labs/lab11/

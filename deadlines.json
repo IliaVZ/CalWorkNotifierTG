@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-02",
   "classes": {
     "CS 61A": [
       {
@@ -374,13 +374,13 @@
         "title": "Homework 11 Classification",
         "raw_due": "12/6",
         "due": "2026-12-06",
-        "url": null
+        "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Fhw%2Fhw11%2Fhw11.ipynb"
       },
       {
         "title": "Lab 10",
         "raw_due": "12/4",
         "due": "2026-12-04",
-        "url": null
+        "url": "https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Flab%2Flab10%2Flab10.ipynb"
       },
       {
         "title": "Homework 12 Extra Credit",
@@ -610,7 +610,7 @@
         "title": "Week 15 survey",
         "raw_due": "2026-12-08",
         "due": "2026-12-08",
-        "url": null
+        "url": "https://forms.gle/hnUkmwEj49FHTrFG6"
       }
     ],
     "CS 47B": [
@@ -878,7 +878,7 @@
         "title": "OPTIONAL: Lab 8 / Project 4: 61kaChow",
         "raw_due": "Due 12/14",
         "due": "2026-12-14",
-        "url": null
+        "url": "https://cs61c.org/fa26/labs/lab08/"
       },
       {
         "title": "Final Exam: 12/14 11:30AM - 2:30PM PT",
@@ -1031,6 +1031,12 @@
         "raw_due": "Nov 30 at 5 PM",
         "due": "2026-11-30",
         "url": "http://prob140.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https://github.com/data-140-berkeley/materials-fa26&branch=main&subPath=hw/Homework_14.ipynb"
+      },
+      {
+        "title": "Homework 15",
+        "raw_due": "Dec 7 at 5 PM",
+        "due": "2026-12-07",
+        "url": "http://prob140.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https://github.com/data-140-berkeley/materials-fa26&branch=main&subPath=hw/Homework_15.ipynb"
       }
     ],
     "DS 100": [
@@ -1104,7 +1110,7 @@
         "title": "Project B",
         "raw_due": "Mon, Dec 07",
         "due": "2026-12-07",
-        "url": null
+        "url": "https://data100.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2FDS-100%2Ffa26-student&branch=main&urlpath=lab%2Ftree%2Ffa26-student%2Fproj%2FprojB%2FprojB.ipynb"
       }
     ],
     "EECS 189": [
@@ -1647,6 +1653,12 @@
         "raw_due": "12/4",
         "due": "2026-12-04",
         "url": "https://cs186berkeley.net/projects/6/"
+      },
+      {
+        "title": "Vitamin 13",
+        "raw_due": "12/7",
+        "due": "2026-12-07",
+        "url": "https://www.gradescope.com/courses/1365054/assignments/9124986"
       }
     ],
     "CS C182": [
@@ -1733,12 +1745,6 @@
         "raw_due": "Wed, Dec 02",
         "due": "2026-12-02",
         "url": "https://berkeley-cs182.github.io/fa26/assets/assignments/hw13_question.pdf"
-      },
-      {
-        "title": "Homework 14",
-        "raw_due": "Wed, Dec 09",
-        "due": "2026-12-09",
-        "url": null
       }
     ]
   }
