@@ -1,8 +1,6 @@
-📅 Nothing due tonight (Thu Dec 3) 🎉
-Next deadline: Fri Dec 4
+📅 Nothing due tonight (Sat Dec 5) 🎉
+Next deadline: Sun Dec 6
 
 Data C8
-• Project 3 (entire project)
-  https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Fproject%2Fproject3%2Fproject3.ipynb
-• Lab 10
-  https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Flab%2Flab10%2Flab10.ipynb
+• Homework 11 Classification
+  https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Fhw%2Fhw11%2Fhw11.ipynb
