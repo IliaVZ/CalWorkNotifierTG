@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02",
+  "generated": "2026-12-06",
   "classes": {
     "CS 61A": [
       {
@@ -216,7 +216,7 @@
         "title": "Homework 10 Finale",
         "raw_due": "Sun 12/13",
         "due": "2026-12-13",
-        "url": null
+        "url": "https://cs61a.org/fa26/hw/hw10/"
       }
     ],
     "Data C8": [
@@ -386,7 +386,7 @@
         "title": "Homework 12 Extra Credit",
         "raw_due": "12/9",
         "due": "2026-12-09",
-        "url": null
+        "url": "https://www.pensive.com/student/classes/data8_fa26/my-assignments/online/7cb6767b-8a3f-48b3-ad96-c0684965576f/submit"
       }
     ],
     "CS 61B": [
