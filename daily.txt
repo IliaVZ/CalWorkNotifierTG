@@ -1,5 +1,6 @@
-📅 Due tonight (Sun Dec 6)
+📅 Nothing due tonight (Mon Dec 7) 🎉
+Next deadline: Wed Dec 9
 
 Data C8
-• Homework 11 Classification
-  https://data8.datahub.berkeley.edu/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdata-8%2Fmaterials-fa26&branch=main&urlpath=tree%2Fmaterials-fa26%2Fhw%2Fhw11%2Fhw11.ipynb
+• Homework 12 Extra Credit
+  https://www.pensive.com/student/classes/data8_fa26/my-assignments/online/7cb6767b-8a3f-48b3-ad96-c0684965576f/submit
