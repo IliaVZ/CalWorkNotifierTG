@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07",
+  "generated": "2026-12-09",
   "classes": {
     "CS 61A": [
       {
@@ -434,15 +434,15 @@
       },
       {
         "title": "Homework HW8: Sorting",
-        "raw_due": "2026/12/09",
-        "due": "2026-12-09",
-        "url": null
+        "raw_due": "2026/12/11",
+        "due": "2026-12-11",
+        "url": "https://www.gradescope.com/courses/1361389/assignments/9173037"
       },
       {
         "title": "Homework HW9: Final Review",
         "raw_due": "2026/12/11",
         "due": "2026-12-11",
-        "url": null
+        "url": "https://www.gradescope.com/courses/1361389/assignments/9174768"
       },
       {
         "title": "Project 0: Particle Simulator",
@@ -648,7 +648,7 @@
         "title": "Homework HW9: Final Review",
         "raw_due": "2026/12/11",
         "due": "2026-12-11",
-        "url": null
+        "url": "https://www.gradescope.com/courses/1361389/assignments/9174768"
       },
       {
         "title": "Project 4A: TimeSeries and NGramMap",
