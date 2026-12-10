@@ -1,7 +1,5 @@
 🗓 This week (Mon Dec 7 – Sun Dec 13)
 
-• Wed Dec 9 — Data C8: Homework 12 Extra Credit
-  https://www.pensive.com/student/classes/data8_fa26/my-assignments/online/7cb6767b-8a3f-48b3-ad96-c0684965576f/submit
 • Fri Dec 11 — CS 47B: Homework HW9: Final Review
   https://www.gradescope.com/courses/1361389/assignments/9174768
 • Sun Dec 13 — CS 61A: Homework 10 Finale
