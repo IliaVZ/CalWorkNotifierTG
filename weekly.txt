@@ -1,6 +1,4 @@
 🗓 This week (Mon Dec 7 – Sun Dec 13)
 
-• Fri Dec 11 — CS 47B: Homework HW9: Final Review
-  https://www.gradescope.com/courses/1361389/assignments/9174768
 • Sun Dec 13 — CS 61A: Homework 10 Finale
   https://cs61a.org/fa26/hw/hw10/
